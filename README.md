@@ -17,7 +17,7 @@ dotnet build MedicalDeviceSafetyPlatform.csproj
 dotnet run --project MedicalDeviceSafetyPlatform.csproj --urls http://localhost:5077
 ```
 
-Visit **http://localhost:5077**. The animated Winters Hospitals welcome page is shown before signing in. Click **New employee? Create an account**, enter an email and password (8+ characters with upper/lowercase, digit, and symbol), then select **Add finding** beside one of the seeded safety notices. Create, view, edit, and comment on a finding. Use **My Findings** to show saved records.
+Visit **http://localhost:5077**. The Winters Hospitals staff sign-in page opens. Click **Create an account**, enter an email and password (8+ characters with upper/lowercase, digit, and symbol), then select **Add finding** beside one of the seeded safety notices. Create, view, edit, and comment on a finding. Use **My Findings** to show saved records.
 
 The SQLite database `findings-demo.db` is created on first launch and excluded from Git. To reset the **local demo** database, stop the app and delete that file. Do not delete a shared/team database.
 
