@@ -1,0 +1,6 @@
+{
+    "files.exclude": {
+        "**/YukiShinobi-[Vv][Ee][Yy][Rr][Aa]*": true,
+        "**/[Vv][Ee][Yy][Rr][Aa]": true
+    }
+}

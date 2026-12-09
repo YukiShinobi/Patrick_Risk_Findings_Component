@@ -4,7 +4,7 @@
  * https://unsplash.com/photos/aYvI1HC7wM0
  * Blurred backdrop and CSS-only transitions; the login posts to Account/Login.
  */
-.winters-public-page { background: #102334; }
+.winters-public-page { background: var(--winters-navy); }
 .winters-public-page .side-nav,
 .winters-public-page .topbar,
 .winters-public-page .footer-note { display: none; }
@@ -18,7 +18,7 @@
     min-height: 800px;
     min-height: max(800px, 100svh);
     overflow: hidden;
-    background: #102334;
+    background: var(--winters-navy);
     color: #fff;
     font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -28,7 +28,7 @@
     z-index: 0;
     background-image:
         linear-gradient(90deg, rgba(6,23,38,.73), rgba(8,27,42,.29) 65%, rgba(7,26,41,.42)),
-        url("https://images.unsplash.com/photo-1764885449332-7eb941d53b7e?auto=format&fit=crop&w=2400&q=85");
+        var(--winters-hospital-image);
     background-size: cover;
     background-position: center;
     filter: blur(8px) brightness(.86);
@@ -100,7 +100,7 @@
     max-width: min(540px, 43%);
     animation: winters-intro-enter .85s ease-out 1.85s both;
 }
-.winters-rule { width: 42px; height: 3px; margin-bottom: 22px; border-radius: 5px; background: #b9eff1; }
+.winters-rule { width: 42px; height: 3px; margin-bottom: 22px; border-radius: 5px; background: var(--winters-aqua); }
 .winters-overline { font-size: 11px; letter-spacing: .24em; font-weight: 780; color: #d2f5ff; margin: 0 0 19px; }
 .winters-welcome h2 {
     margin: 0 0 20px;
@@ -150,7 +150,7 @@
     transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
 }
 .winters-field input::placeholder { color: #aebfc9; }
-.winters-field input:focus { border-color: #b9eff1; background: rgba(255,255,255,.14); box-shadow: 0 0 0 3px rgba(163,230,244,.15); }
+.winters-field input:focus { border-color: var(--winters-aqua); background: rgba(255,255,255,.14); box-shadow: 0 0 0 3px rgba(163,230,244,.15); }
 .winters-register {
     display: inline-block;
     color: #d3eef5;
@@ -182,7 +182,7 @@
     border: none;
     border-radius: 999px;
     background: #fff;
-    color: #0c2c42;
+    color: var(--winters-button-ink);
     font-size: 16px;
     font-weight: 780;
     cursor: pointer;
