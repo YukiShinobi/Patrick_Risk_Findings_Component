@@ -183,3 +183,34 @@ a:focus-visible, button:focus-visible {
     outline: 2px solid var(--action);
     outline-offset: 3px;
 }
+
+/* Keep findings, validation messages and risk indicators readable throughout. */
+@keyframes workspace-enter {
+    from { opacity: .65; translate: 0 6px; }
+}
+@keyframes workspace-rule {
+    from { transform: scaleX(0); }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+    .landing-masthead, .staff-login h1, .page-title, .stat-card {
+        animation: workspace-enter .32s cubic-bezier(.2,.75,.25,1) backwards;
+    }
+    .stat-card:nth-child(2) { animation-delay: 45ms; }
+    .stat-card:nth-child(3) { animation-delay: 90ms; }
+    .nav-link-app { transition: color .2s, box-shadow .22s, background-color .22s; }
+    .nav-link-app span { display: inline-block; transition: translate .2s ease-out; }
+    .nav-link-app:is(:focus-visible, :hover) span { translate: 3px 0; }
+    .nav-link-app.active { box-shadow: inset 3px 0 var(--action); }
+    .page-title::after {
+        content: "";
+        display: block;
+        width: 36px;
+        height: 2px;
+        margin-top: 8px;
+        background: var(--action);
+        transform-origin: left;
+        animation: workspace-rule .45s ease-out;
+    }
+    .table tbody tr { transition: background-color .18s; }
+    .btn:not(:disabled):active { scale: .98; }
+}
